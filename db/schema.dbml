@@ -1,0 +1,19 @@
+Table "table_fce_HXaxTJFk-Y48GpyeZ" [headercolor: #175e7a] {
+	id integer [ pk, increment, not null ]
+}
+
+Table "table_tobE-OhM7J1KGit40vhZJ" [headercolor: #175e7a] {
+	id integer [ pk, increment, not null ]
+}
+
+Table table_C1eLsi1hIl2sL4CqvwtXt [headercolor: #175e7a] {
+	id integer [ pk, increment, not null ]
+}
+
+Table table_bkAE1Xf8kLDI2hn5gVcQv [headercolor: #175e7a] {
+	id integer [ pk, increment, not null ]
+}
+
+Ref "fk_table_tobE-OhM7J1KGit40vhZJ_id_table_fce_HXaxTJFk-Y48GpyeZ" {
+	"table_tobE-OhM7J1KGit40vhZJ".id - "table_fce_HXaxTJFk-Y48GpyeZ".id [ delete: no action, update: no action ]
+}
